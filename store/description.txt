@@ -7,3 +7,5 @@ How it works:
 - Lights up the screen so it's easier to spot in the dark.
 
 Needs a watch with a speaker (Pebble Time 2 or Pebble 2 Duo). If the watch's speaker is muted in Settings > Sounds & Haptics or by Quiet Time, it can only vibrate, and the screen says so.
+
+Privacy policy: Find My Watch does not collect, store or send any personal data. It makes no internet connections. The settings page runs entirely on your phone, and the only messages it sends are "stop" and "ring" commands to your watch over Bluetooth.

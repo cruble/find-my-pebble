@@ -1,0 +1,9 @@
+Lost your watch somewhere in the house? Vibration alone is hard to hear from another room. Find My Watch turns your watch into a lost baby penguin that cries out with a loud, repeating siren through the speaker, and vibrates, until you find it. Then it cheers.
+
+How it works:
+- Start it from your phone: in the Pebble app, open Find My Watch's settings. That opens the app on your watch and it starts ringing right away. You can also start it from the watch's app menu.
+- Stop it when you find it: press any button on the watch, or tap Stop alarm on the same settings page in the Pebble app.
+- Gives up after 5 minutes to save the battery. Press Select to ring again.
+- Lights up the screen so it's easier to spot in the dark.
+
+Needs a watch with a speaker (Pebble Time 2 or Pebble 2 Duo). If the watch's speaker is muted in Settings > Sounds & Haptics or by Quiet Time, it can only vibrate, and the screen says so.

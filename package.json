@@ -1,0 +1,49 @@
+{
+  "name": "find-my-watch",
+  "author": "Chad Ruble",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Find My Watch",
+    "uuid": "1c9894d4-405b-4c85-b51b-3e8bf9735c5a",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "Command"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "bitmap",
+          "name": "PENGUIN_SAD",
+          "file": "images/penguin_sad.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "PENGUIN_HAPPY",
+          "file": "images/penguin_happy.png"
+        }
+      ]
+    },
+    "capabilities": [
+      "configurable"
+    ]
+  }
+}

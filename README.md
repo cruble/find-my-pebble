@@ -46,3 +46,7 @@ steps so it stays pixel-crisp. To change it, edit the script and run:
 ```sh
 uv run --no-project --with pillow python tools/make_penguin.py
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
